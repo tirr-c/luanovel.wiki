@@ -1,6 +1,8 @@
 luanovel Conversation Script
 ===
 
+아래에 있는 스크립트는 컨셉트입니다. 아직 문법 규정은 정해지지 않았습니다.
+
 `my_script.lcs`:
 
     !default-language ko-KR
